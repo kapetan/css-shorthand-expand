@@ -14,6 +14,11 @@ var RGBA = rgba({ exact: true });
 module.exports = function(value) {
 	value = value.toLowerCase();
 
+	// Support CSS custom property (var name)
+	if (/^var\(\s*--[a-zA-Z0-9-_]+\s*\)$/.test(value)) {
+		return true;
+	}
+
 	return !!keywords[value] ||
 		value === 'currentcolor' ||
 		value === 'transparent' ||

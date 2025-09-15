@@ -74,5 +74,26 @@
 		"border-right-color": "inherit",
 		"border-bottom-color": "inherit",
 		"border-left-color": "inherit"
+	},
+	"var(--my-color)": {
+		"border-top-color": "var(--my-color)",
+		"border-right-color": "var(--my-color)",
+		"border-bottom-color": "var(--my-color)",
+		"border-left-color": "var(--my-color)"
+	},
+	"1px solid var(--my-color)": {
+		"border-top-width": "1px",
+		"border-right-width": "1px",
+		"border-bottom-width": "1px",
+		"border-left-width": "1px",
+		"border-top-style": "solid",
+		"border-right-style": "solid",
+		"border-bottom-style": "solid",
+		"border-left-style": "solid",
+		"border-top-color": "var(--my-color)",
+		"border-right-color": "var(--my-color)",
+		"border-bottom-color": "var(--my-color)",
+		"border-left-color": "var(--my-color)"
 	}
+	
 }
